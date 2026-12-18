@@ -1,15 +1,8 @@
-version: '3.8'
-
 services:
-    nextjs:
-        ports:
-            - 80:80
-        build:
-            context: ./
-            dockerfile: ./.docker/dockerfile
-        volumes:
-            - ./:/usr/src/app
-            - /usr/src/app/node_modules
-            - /usr/src/app/.next
-        env_file:
-            - .env
+  nextjs:
+    container_name: benzotti.me
+    ports:
+      - 8080:80
+    build:
+      context: ./
+      dockerfile: ./Dockerfile
