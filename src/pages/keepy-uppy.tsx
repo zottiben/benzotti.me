@@ -44,10 +44,8 @@ export default function KeepyUppy() {
             allowFullScreen
           />
         </div>
-        <Link href="/">
-          <a className="text-green-500 font-body text-sm mt-4 hover:underline">
-            ← back
-          </a>
+        <Link href="/" className="text-green-500 font-body text-sm mt-4 hover:underline">
+          ← back
         </Link>
       </div>
     </>

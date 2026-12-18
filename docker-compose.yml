@@ -1,8 +1,14 @@
 services:
   nextjs:
     container_name: benzotti.me
+    restart: unless-stopped
     ports:
-      - 8080:80
+      - 8080:3000
     build:
       context: ./
       dockerfile: ./Dockerfile
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "1"
