@@ -1,4 +1,4 @@
-import { memo, ReactNode } from "react";
+import { memo, JSX, ReactNode } from "react";
 import Head from "next/head";
 
 interface PageProps {

@@ -1,15 +1,14 @@
-version: '3.8'
-
 services:
-    nextjs:
-        ports:
-            - 80:80
-        build:
-            context: ./
-            dockerfile: ./.docker/dockerfile
-        volumes:
-            - ./:/usr/src/app
-            - /usr/src/app/node_modules
-            - /usr/src/app/.next
-        env_file:
-            - .env
+  nextjs:
+    container_name: benzotti.me
+    restart: unless-stopped
+    ports:
+      - 8080:3000
+    build:
+      context: ./
+      dockerfile: ./Dockerfile
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "1"
